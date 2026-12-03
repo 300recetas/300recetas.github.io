@@ -44,7 +44,8 @@ p{margin:0}img{display:block;max-width:100%;height:auto}
 .pr{color:var(--soft);font-size:16px}.pr b{color:var(--ink);font-size:20px;white-space:nowrap}
 .st{display:flex;gap:8px;align-items:center;margin-top:16px;font-size:15px;color:var(--soft)}
 .st i{color:#E9A400;font-style:normal;letter-spacing:2px}
-.pains{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:32px;align-items:center}
+.pimg{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 30px rgba(42,32,24,.14)}
+.pains{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:32px;align-items:center}
 .pl{display:grid;gap:12px;margin-top:22px}
 .pl div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
 .stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,48px);align-items:start}
@@ -83,7 +84,7 @@ details p{margin-top:8px;color:var(--soft)}
 footer{background:#2A2018;color:#D8C8B6;font-size:13px;line-height:1.65;padding:28px max(5vw,16px) 110px;text-align:center}
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:12px;z-index:9;box-shadow:0 -8px 24px rgba(0,0,0,.08)}
 .sticky .cta{min-height:50px;font-size:17px;padding:0 22px}
-@media(max-width:860px){.hero,.stage,.pains,.two,.proof .w{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1}.pains svg{max-width:220px;margin:0 auto}.bon{grid-template-columns:repeat(2,minmax(0,1fr))}.offer{grid-template-columns:minmax(0,1fr);text-align:center}.offer img{max-width:170px;margin:0 auto}.offer .ok{text-align:left}}
+@media(max-width:860px){.hero,.stage,.pains,.two,.proof .w{grid-template-columns:minmax(0,1fr)}.hero>img{order:-1}.pimg{max-width:460px;margin:0 auto}.bon{grid-template-columns:repeat(2,minmax(0,1fr))}.offer{grid-template-columns:minmax(0,1fr);text-align:center}.offer img{max-width:170px;margin:0 auto}.offer .ok{text-align:left}}
 @media(max-width:600px){.sticky{display:flex}.bon{grid-template-columns:minmax(0,1fr)}.idx{gap:8px}.idx a{padding:4px}}
 </style>
 </head>
@@ -117,18 +118,7 @@ footer{background:#2A2018;color:#D8C8B6;font-size:13px;line-height:1.65;padding:
       </div>
       <p style="margin-top:20px;font-size:18px">No necesitas ser chef. Necesitas <b>un recetario ordenado, con recetas fáciles</b> y la información de cada una a la mano.</p>
     </div>
-    <svg viewBox="0 0 260 240" role="img" aria-label="Tazón de puré de ahuyama con cuchara, aguacate y zanahoria">
-      <circle cx="130" cy="125" r="108" fill="#FDE6D2"/>
-      <ellipse cx="130" cy="196" rx="86" ry="12" fill="#000" opacity=".08"/>
-      <path d="M48 128Q130 140 212 128Q206 192 130 194Q54 192 48 128Z" fill="#fff" stroke="#F0E2D2" stroke-width="3"/>
-      <ellipse cx="130" cy="128" rx="82" ry="18" fill="#F08A3C"/>
-      <ellipse cx="118" cy="123" rx="46" ry="7" fill="#F6A866"/>
-      <rect x="148" y="40" width="13" height="86" rx="6.5" transform="rotate(28 154 83)" fill="#E9DCCC"/>
-      <ellipse cx="172" cy="122" rx="19" ry="10" transform="rotate(28 172 122)" fill="#D9CBB9"/>
-      <g transform="translate(46 62) rotate(-18)"><path d="M0-28C21-28 27-4 21 10 15 24-15 24-21 10-27-4-21-28 0-28Z" fill="#2F6B4E"/><path d="M0-21C15-21 19-3 15 8 11 18-11 18-15 8-19-3-15-21 0-21Z" fill="#B7D98B"/><circle cy="1" r="9" fill="#8A5A2B"/></g>
-      <g transform="translate(222 70) rotate(30)"><path d="M-9-28H9L3 28Q0 32-3 28Z" fill="#F08A3C"/><path d="M0-28q-7-12-14-14M0-28q1-14 0-18M0-28q7-12 13-12" stroke="#2F6B4E" stroke-width="4" fill="none" stroke-linecap="round"/></g>
-      <g transform="translate(206 200)"><circle r="15" fill="#FFF1C9" stroke="#F2D27A" stroke-width="3"/><circle r="3" fill="#E8C35A"/></g>
-    </svg>
+    <img class="pimg" src="img/mama-bebe.webp" width="700" height="500" loading="lazy" decoding="async" alt="Mamá sonriendo mientras le da puré con cuchara a su bebé feliz">
   </div>
 </section>
 
